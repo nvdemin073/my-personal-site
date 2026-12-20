@@ -2,7 +2,7 @@
   "version": 1,
   "chess": {
     "username": "peretoka73",
-    "updatedAt": "2026-12-20T04:59:31.490030+00:00",
+    "updatedAt": "2026-12-20T12:15:41.020215+00:00",
     "stats": {
       "chess_rapid": {
         "last": {
@@ -148,11 +148,25 @@
     ]
   },
   "garmin": {
-    "updatedAt": "2026-12-20T04:59:35.141811+00:00",
+    "updatedAt": "2026-12-20T12:15:45.505139+00:00",
     "month": "2026-12",
-    "monthRuns": 6,
-    "monthDistanceKm": 37.78,
+    "monthRuns": 8,
+    "monthDistanceKm": 50.81,
     "recentRuns": [
+      {
+        "date": "2026-12-17",
+        "distanceKm": 5.712,
+        "durationSeconds": 1730,
+        "paceSecondsPerKm": 303,
+        "garminActivityId": 25451467890
+      },
+      {
+        "date": "2026-12-14",
+        "distanceKm": 7.319,
+        "durationSeconds": 2444,
+        "paceSecondsPerKm": 334,
+        "garminActivityId": 25451465884
+      },
       {
         "date": "2026-12-14",
         "distanceKm": 1.115,
@@ -348,23 +362,23 @@
         "durationSeconds": 3054,
         "paceSecondsPerKm": 379,
         "garminActivityId": 24826806376
-      },
-      {
-        "date": "2026-10-21",
-        "distanceKm": 3.431,
-        "durationSeconds": 923,
-        "paceSecondsPerKm": 269,
-        "garminActivityId": 24826803918
-      },
-      {
-        "date": "2026-10-21",
-        "distanceKm": 5.55,
-        "durationSeconds": 1702,
-        "paceSecondsPerKm": 307,
-        "garminActivityId": 24826802407
       }
     ],
     "runs": [
+      {
+        "date": "2026-12-17",
+        "distanceKm": 5.712,
+        "durationSeconds": 1730,
+        "paceSecondsPerKm": 303,
+        "garminActivityId": 25451467890
+      },
+      {
+        "date": "2026-12-14",
+        "distanceKm": 7.319,
+        "durationSeconds": 2444,
+        "paceSecondsPerKm": 334,
+        "garminActivityId": 25451465884
+      },
       {
         "date": "2026-12-14",
         "distanceKm": 1.115,
@@ -5933,7 +5947,7 @@
     ],
     "historyComplete": true,
     "historyStart": "2023-10-02",
-    "totalRuns": 795,
-    "totalDistanceKm": 4523.16
+    "totalRuns": 797,
+    "totalDistanceKm": 4536.19
   }
 }
